@@ -96,19 +96,29 @@ struct ImportFlowView: View {
                     .tint(.blue)
                 }
 
-                Button {
-                    showFilePicker = true
-                } label: {
-                    Label(
-                        viewModel.selectedFileName == nil ? "Choose PDF File" : "Choose Different File",
-                        systemImage: "folder"
-                    )
-                    .font(.headline)
-                    .frame(maxWidth: .infinity)
-                    .padding(.vertical, 14)
+                if viewModel.selectedFileName == nil {
+                    Button {
+                        showFilePicker = true
+                    } label: {
+                        Label("Choose PDF File", systemImage: "folder")
+                            .font(.headline)
+                            .frame(maxWidth: .infinity)
+                            .padding(.vertical, 14)
+                    }
+                    .buttonStyle(.borderedProminent)
+                    .tint(.blue)
+                } else {
+                    Button {
+                        showFilePicker = true
+                    } label: {
+                        Label("Choose Different File", systemImage: "folder")
+                            .font(.headline)
+                            .frame(maxWidth: .infinity)
+                            .padding(.vertical, 14)
+                    }
+                    .buttonStyle(.bordered)
+                    .tint(.secondary)
                 }
-                .buttonStyle(viewModel.selectedFileName == nil ? .borderedProminent : .bordered)
-                .tint(viewModel.selectedFileName == nil ? .blue : .secondary)
             }
             .padding(.horizontal, 24)
             .padding(.bottom, 32)
