@@ -36,7 +36,7 @@ final class ParsingCoordinator {
         // Fall back to OCR
         let ocrText = try await ocrParser.extractTextViaOCR(from: document)
         if ocrText.count > 50 {
-            var result = textParser.parse(ocrText)
+            let result = textParser.parse(ocrText)
             // Re-wrap as OCR result with lower confidence
             let adjusted = ParserResult(
                 transactions: result.transactions.map { txn in
