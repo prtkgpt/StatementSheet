@@ -1,6 +1,6 @@
 import Foundation
 import SwiftData
-import UniformTypeIdentifiers
+import Observation
 
 @MainActor
 @Observable
