@@ -50,7 +50,7 @@ struct RecentStatementRow: View {
 
             HStack(spacing: 12) {
                 Label("\(statement.transactionCount)", systemImage: "list.bullet")
-                Label(statement.importDate, style: .date)
+                Text(statement.importDate, style: .date)
 
                 if !statement.exportedFormats.isEmpty {
                     Label("Exported", systemImage: "checkmark.circle")
