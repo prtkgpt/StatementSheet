@@ -6,114 +6,292 @@
 	objectVersion = 56;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		A1B2C3D401000000000000AA /* StatementSheetApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D401000000000000AB /* StatementSheetApp.swift */; };
+		A1B2C3D402000000000000AA /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D402000000000000AB /* RootView.swift */; };
+		A1B2C3D403000000000000AA /* TransactionRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D403000000000000AB /* TransactionRow.swift */; };
+		A1B2C3D404000000000000AA /* ImportedStatement.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D404000000000000AB /* ImportedStatement.swift */; };
+		A1B2C3D405000000000000AA /* ParserResult.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D405000000000000AB /* ParserResult.swift */; };
+		A1B2C3D406000000000000AA /* HomeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D406000000000000AB /* HomeViewModel.swift */; };
+		A1B2C3D407000000000000AA /* ImportViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D407000000000000AB /* ImportViewModel.swift */; };
+		A1B2C3D408000000000000AA /* ReviewViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D408000000000000AB /* ReviewViewModel.swift */; };
+		A1B2C3D409000000000000AA /* ExportViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D409000000000000AB /* ExportViewModel.swift */; };
+		A1B2C3D410000000000000AA /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D410000000000000AB /* OnboardingView.swift */; };
+		A1B2C3D411000000000000AA /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D411000000000000AB /* HomeView.swift */; };
+		A1B2C3D412000000000000AA /* RecentStatementsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D412000000000000AB /* RecentStatementsView.swift */; };
+		A1B2C3D413000000000000AA /* ImportFlowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D413000000000000AB /* ImportFlowView.swift */; };
+		A1B2C3D414000000000000AA /* ParsingProgressView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D414000000000000AB /* ParsingProgressView.swift */; };
+		A1B2C3D415000000000000AA /* StatementReviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D415000000000000AB /* StatementReviewView.swift */; };
+		A1B2C3D416000000000000AA /* EditTransactionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D416000000000000AB /* EditTransactionView.swift */; };
+		A1B2C3D417000000000000AA /* ExportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D417000000000000AB /* ExportView.swift */; };
+		A1B2C3D418000000000000AA /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D418000000000000AB /* SettingsView.swift */; };
+		A1B2C3D419000000000000AA /* TransactionRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D419000000000000AB /* TransactionRowView.swift */; };
+		A1B2C3D420000000000000AA /* SharedComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D420000000000000AB /* SharedComponents.swift */; };
+		A1B2C3D421000000000000AA /* StatementParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D421000000000000AB /* StatementParser.swift */; };
+		A1B2C3D422000000000000AA /* GenericBankStatementParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D422000000000000AB /* GenericBankStatementParser.swift */; };
+		A1B2C3D423000000000000AA /* OCRStatementParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D423000000000000AB /* OCRStatementParser.swift */; };
+		A1B2C3D424000000000000AA /* ExportService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D424000000000000AB /* ExportService.swift */; };
+		A1B2C3D425000000000000AA /* CSVExportService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D425000000000000AB /* CSVExportService.swift */; };
+		A1B2C3D426000000000000AA /* XLSXExportService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D426000000000000AB /* XLSXExportService.swift */; };
+		A1B2C3D427000000000000AA /* GoogleSheetsExportService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D427000000000000AB /* GoogleSheetsExportService.swift */; };
+		A1B2C3D428000000000000AA /* PersistenceService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D428000000000000AB /* PersistenceService.swift */; };
+		A1B2C3D429000000000000AA /* Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D429000000000000AB /* Extensions.swift */; };
+		A1B2C3D430000000000000AA /* SampleData.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D430000000000000AB /* SampleData.swift */; };
+		A1B2C3D431000000000000AA /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A1B2C3D431000000000000AB /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A1B2C3D4FF000000000000CC /* StatementSheet.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = StatementSheet.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A1B2C3D401000000000000AB /* StatementSheetApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatementSheetApp.swift; sourceTree = "<group>"; };
+		A1B2C3D402000000000000AB /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		A1B2C3D403000000000000AB /* TransactionRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransactionRow.swift; sourceTree = "<group>"; };
+		A1B2C3D404000000000000AB /* ImportedStatement.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImportedStatement.swift; sourceTree = "<group>"; };
+		A1B2C3D405000000000000AB /* ParserResult.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParserResult.swift; sourceTree = "<group>"; };
+		A1B2C3D406000000000000AB /* HomeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewModel.swift; sourceTree = "<group>"; };
+		A1B2C3D407000000000000AB /* ImportViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImportViewModel.swift; sourceTree = "<group>"; };
+		A1B2C3D408000000000000AB /* ReviewViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewViewModel.swift; sourceTree = "<group>"; };
+		A1B2C3D409000000000000AB /* ExportViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExportViewModel.swift; sourceTree = "<group>"; };
+		A1B2C3D410000000000000AB /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		A1B2C3D411000000000000AB /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		A1B2C3D412000000000000AB /* RecentStatementsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecentStatementsView.swift; sourceTree = "<group>"; };
+		A1B2C3D413000000000000AB /* ImportFlowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImportFlowView.swift; sourceTree = "<group>"; };
+		A1B2C3D414000000000000AB /* ParsingProgressView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParsingProgressView.swift; sourceTree = "<group>"; };
+		A1B2C3D415000000000000AB /* StatementReviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatementReviewView.swift; sourceTree = "<group>"; };
+		A1B2C3D416000000000000AB /* EditTransactionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditTransactionView.swift; sourceTree = "<group>"; };
+		A1B2C3D417000000000000AB /* ExportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExportView.swift; sourceTree = "<group>"; };
+		A1B2C3D418000000000000AB /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		A1B2C3D419000000000000AB /* TransactionRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransactionRowView.swift; sourceTree = "<group>"; };
+		A1B2C3D420000000000000AB /* SharedComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedComponents.swift; sourceTree = "<group>"; };
+		A1B2C3D421000000000000AB /* StatementParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatementParser.swift; sourceTree = "<group>"; };
+		A1B2C3D422000000000000AB /* GenericBankStatementParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GenericBankStatementParser.swift; sourceTree = "<group>"; };
+		A1B2C3D423000000000000AB /* OCRStatementParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OCRStatementParser.swift; sourceTree = "<group>"; };
+		A1B2C3D424000000000000AB /* ExportService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExportService.swift; sourceTree = "<group>"; };
+		A1B2C3D425000000000000AB /* CSVExportService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CSVExportService.swift; sourceTree = "<group>"; };
+		A1B2C3D426000000000000AB /* XLSXExportService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XLSXExportService.swift; sourceTree = "<group>"; };
+		A1B2C3D427000000000000AB /* GoogleSheetsExportService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoogleSheetsExportService.swift; sourceTree = "<group>"; };
+		A1B2C3D428000000000000AB /* PersistenceService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceService.swift; sourceTree = "<group>"; };
+		A1B2C3D429000000000000AB /* Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extensions.swift; sourceTree = "<group>"; };
+		A1B2C3D430000000000000AB /* SampleData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SampleData.swift; sourceTree = "<group>"; };
+		A1B2C3D431000000000000AB /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
 /* Begin PBXGroup section */
-		00000000000000000000001 /* StatementSheet */ = {
+		A1B2C3D4FF000000000000DD /* Root */ = {
 			isa = PBXGroup;
 			children = (
-				00000000000000000000002 /* App */,
-				00000000000000000000003 /* Models */,
-				00000000000000000000004 /* ViewModels */,
-				00000000000000000000005 /* Views */,
-				00000000000000000000006 /* Services */,
-				00000000000000000000007 /* Utilities */,
-				00000000000000000000008 /* Resources */,
-				00000000000000000000009 /* Preview Content */,
-			);
-			path = StatementSheet;
-			sourceTree = "<group>";
-		};
-		00000000000000000000002 /* App */ = {
-			isa = PBXGroup;
-			children = (
-			);
-			path = App;
-			sourceTree = "<group>";
-		};
-		00000000000000000000003 /* Models */ = {
-			isa = PBXGroup;
-			children = (
-			);
-			path = Models;
-			sourceTree = "<group>";
-		};
-		00000000000000000000004 /* ViewModels */ = {
-			isa = PBXGroup;
-			children = (
-			);
-			path = ViewModels;
-			sourceTree = "<group>";
-		};
-		00000000000000000000005 /* Views */ = {
-			isa = PBXGroup;
-			children = (
-			);
-			path = Views;
-			sourceTree = "<group>";
-		};
-		00000000000000000000006 /* Services */ = {
-			isa = PBXGroup;
-			children = (
-			);
-			path = Services;
-			sourceTree = "<group>";
-		};
-		00000000000000000000007 /* Utilities */ = {
-			isa = PBXGroup;
-			children = (
-			);
-			path = Utilities;
-			sourceTree = "<group>";
-		};
-		00000000000000000000008 /* Resources */ = {
-			isa = PBXGroup;
-			children = (
-			);
-			path = Resources;
-			sourceTree = "<group>";
-		};
-		00000000000000000000009 /* Preview Content */ = {
-			isa = PBXGroup;
-			children = (
-			);
-			path = "Preview Content";
-			sourceTree = "<group>";
-		};
-		0000000000000000000000A /* Root */ = {
-			isa = PBXGroup;
-			children = (
-				00000000000000000000001 /* StatementSheet */,
-				0000000000000000000000B /* Products */,
+				A1B2C3D4FF000000000000EE /* StatementSheet */,
+				A1B2C3D4FF000000000000FF /* Products */,
 			);
 			sourceTree = "<group>";
 		};
-		0000000000000000000000B /* Products */ = {
+		A1B2C3D4FF000000000000FF /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				0000000000000000000000C /* StatementSheet.app */,
+				A1B2C3D4FF000000000000CC /* StatementSheet.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
 		};
+		A1B2C3D4FF000000000000EE /* StatementSheet */ = {
+			isa = PBXGroup;
+			children = (
+				A1B2C3D4F1000000000000GG /* App */,
+				A1B2C3D4F2000000000000GG /* Models */,
+				A1B2C3D4F3000000000000GG /* ViewModels */,
+				A1B2C3D4F4000000000000GG /* Views */,
+				A1B2C3D4F5000000000000GG /* Services */,
+				A1B2C3D4F6000000000000GG /* Utilities */,
+				A1B2C3D4F7000000000000GG /* Resources */,
+				A1B2C3D4F8000000000000GG /* Preview Content */,
+			);
+			path = StatementSheet;
+			sourceTree = "<group>";
+		};
+		A1B2C3D4F1000000000000GG /* App */ = {
+			isa = PBXGroup;
+			children = (
+				A1B2C3D401000000000000AB /* StatementSheetApp.swift */,
+				A1B2C3D402000000000000AB /* RootView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		A1B2C3D4F2000000000000GG /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A1B2C3D403000000000000AB /* TransactionRow.swift */,
+				A1B2C3D404000000000000AB /* ImportedStatement.swift */,
+				A1B2C3D405000000000000AB /* ParserResult.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A1B2C3D4F3000000000000GG /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				A1B2C3D406000000000000AB /* HomeViewModel.swift */,
+				A1B2C3D407000000000000AB /* ImportViewModel.swift */,
+				A1B2C3D408000000000000AB /* ReviewViewModel.swift */,
+				A1B2C3D409000000000000AB /* ExportViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		A1B2C3D4F4000000000000GG /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A1B2C3D4F4100000000000GG /* Onboarding */,
+				A1B2C3D4F4200000000000GG /* Home */,
+				A1B2C3D4F4300000000000GG /* Import */,
+				A1B2C3D4F4400000000000GG /* Parsing */,
+				A1B2C3D4F4500000000000GG /* Review */,
+				A1B2C3D4F4600000000000GG /* Export */,
+				A1B2C3D4F4700000000000GG /* Settings */,
+				A1B2C3D4F4800000000000GG /* Components */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		A1B2C3D4F4100000000000GG /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				A1B2C3D410000000000000AB /* OnboardingView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		A1B2C3D4F4200000000000GG /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				A1B2C3D411000000000000AB /* HomeView.swift */,
+				A1B2C3D412000000000000AB /* RecentStatementsView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		A1B2C3D4F4300000000000GG /* Import */ = {
+			isa = PBXGroup;
+			children = (
+				A1B2C3D413000000000000AB /* ImportFlowView.swift */,
+			);
+			path = Import;
+			sourceTree = "<group>";
+		};
+		A1B2C3D4F4400000000000GG /* Parsing */ = {
+			isa = PBXGroup;
+			children = (
+				A1B2C3D414000000000000AB /* ParsingProgressView.swift */,
+			);
+			path = Parsing;
+			sourceTree = "<group>";
+		};
+		A1B2C3D4F4500000000000GG /* Review */ = {
+			isa = PBXGroup;
+			children = (
+				A1B2C3D415000000000000AB /* StatementReviewView.swift */,
+				A1B2C3D416000000000000AB /* EditTransactionView.swift */,
+			);
+			path = Review;
+			sourceTree = "<group>";
+		};
+		A1B2C3D4F4600000000000GG /* Export */ = {
+			isa = PBXGroup;
+			children = (
+				A1B2C3D417000000000000AB /* ExportView.swift */,
+			);
+			path = Export;
+			sourceTree = "<group>";
+		};
+		A1B2C3D4F4700000000000GG /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				A1B2C3D418000000000000AB /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		A1B2C3D4F4800000000000GG /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				A1B2C3D419000000000000AB /* TransactionRowView.swift */,
+				A1B2C3D420000000000000AB /* SharedComponents.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		A1B2C3D4F5000000000000GG /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				A1B2C3D4F5100000000000GG /* Parser */,
+				A1B2C3D4F5200000000000GG /* Export */,
+				A1B2C3D4F5300000000000GG /* Persistence */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		A1B2C3D4F5100000000000GG /* Parser */ = {
+			isa = PBXGroup;
+			children = (
+				A1B2C3D421000000000000AB /* StatementParser.swift */,
+				A1B2C3D422000000000000AB /* GenericBankStatementParser.swift */,
+				A1B2C3D423000000000000AB /* OCRStatementParser.swift */,
+			);
+			path = Parser;
+			sourceTree = "<group>";
+		};
+		A1B2C3D4F5200000000000GG /* Export */ = {
+			isa = PBXGroup;
+			children = (
+				A1B2C3D424000000000000AB /* ExportService.swift */,
+				A1B2C3D425000000000000AB /* CSVExportService.swift */,
+				A1B2C3D426000000000000AB /* XLSXExportService.swift */,
+				A1B2C3D427000000000000AB /* GoogleSheetsExportService.swift */,
+			);
+			path = Export;
+			sourceTree = "<group>";
+		};
+		A1B2C3D4F5300000000000GG /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				A1B2C3D428000000000000AB /* PersistenceService.swift */,
+			);
+			path = Persistence;
+			sourceTree = "<group>";
+		};
+		A1B2C3D4F6000000000000GG /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				A1B2C3D429000000000000AB /* Extensions.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		A1B2C3D4F7000000000000GG /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				A1B2C3D431000000000000AB /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		A1B2C3D4F8000000000000GG /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				A1B2C3D430000000000000AB /* SampleData.swift */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
-/* Begin PBXFileReference section */
-		0000000000000000000000C /* StatementSheet.app */ = {
-			isa = PBXFileReference;
-			explicitFileType = wrapper.application;
-			includeInIndex = 0;
-			path = StatementSheet.app;
-			sourceTree = BUILT_PRODUCTS_DIR;
-		};
-/* End PBXFileReference section */
-
 /* Begin PBXNativeTarget section */
-		0000000000000000000000D /* StatementSheet */ = {
+		A1B2C3D4FF000000000000BB /* StatementSheet */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 0000000000000000000000E /* Build configuration list for PBXNativeTarget "StatementSheet" */;
+			buildConfigurationList = A1B2C3D4FF00000000000022 /* Build configuration list for PBXNativeTarget "StatementSheet" */;
 			buildPhases = (
-				0000000000000000000000F /* Sources */,
-				00000000000000000000010 /* Frameworks */,
-				00000000000000000000011 /* Resources */,
+				A1B2C3D4FF00000000000011 /* Sources */,
+				A1B2C3D4FF00000000000033 /* Frameworks */,
+				A1B2C3D4FF00000000000044 /* Resources */,
 			);
 			buildRules = (
 			);
@@ -121,20 +299,25 @@
 			);
 			name = StatementSheet;
 			productName = StatementSheet;
-			productReference = 0000000000000000000000C /* StatementSheet.app */;
+			productReference = A1B2C3D4FF000000000000CC /* StatementSheet.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		00000000000000000000012 /* Project object */ = {
+		A1B2C3D4FF00000000000099 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
-				LastSwiftUpdateCheck = 1500;
-				LastUpgradeCheck = 1500;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					A1B2C3D4FF000000000000BB = {
+						CreatedOnToolsVersion = 15.4;
+					};
+				};
 			};
-			buildConfigurationList = 00000000000000000000013 /* Build configuration list for PBXProject "StatementSheet" */;
+			buildConfigurationList = A1B2C3D4FF00000000000055 /* Build configuration list for PBXProject "StatementSheet" */;
 			compatibilityVersion = "Xcode 14.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
@@ -142,28 +325,58 @@
 				en,
 				Base,
 			);
-			mainGroup = 0000000000000000000000A /* Root */;
-			productRefGroup = 0000000000000000000000B /* Products */;
+			mainGroup = A1B2C3D4FF000000000000DD /* Root */;
+			productRefGroup = A1B2C3D4FF000000000000FF /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				0000000000000000000000D /* StatementSheet */,
+				A1B2C3D4FF000000000000BB /* StatementSheet */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXSourcesBuildPhase section */
-		0000000000000000000000F /* Sources */ = {
+		A1B2C3D4FF00000000000011 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A1B2C3D401000000000000AA /* StatementSheetApp.swift in Sources */,
+				A1B2C3D402000000000000AA /* RootView.swift in Sources */,
+				A1B2C3D403000000000000AA /* TransactionRow.swift in Sources */,
+				A1B2C3D404000000000000AA /* ImportedStatement.swift in Sources */,
+				A1B2C3D405000000000000AA /* ParserResult.swift in Sources */,
+				A1B2C3D406000000000000AA /* HomeViewModel.swift in Sources */,
+				A1B2C3D407000000000000AA /* ImportViewModel.swift in Sources */,
+				A1B2C3D408000000000000AA /* ReviewViewModel.swift in Sources */,
+				A1B2C3D409000000000000AA /* ExportViewModel.swift in Sources */,
+				A1B2C3D410000000000000AA /* OnboardingView.swift in Sources */,
+				A1B2C3D411000000000000AA /* HomeView.swift in Sources */,
+				A1B2C3D412000000000000AA /* RecentStatementsView.swift in Sources */,
+				A1B2C3D413000000000000AA /* ImportFlowView.swift in Sources */,
+				A1B2C3D414000000000000AA /* ParsingProgressView.swift in Sources */,
+				A1B2C3D415000000000000AA /* StatementReviewView.swift in Sources */,
+				A1B2C3D416000000000000AA /* EditTransactionView.swift in Sources */,
+				A1B2C3D417000000000000AA /* ExportView.swift in Sources */,
+				A1B2C3D418000000000000AA /* SettingsView.swift in Sources */,
+				A1B2C3D419000000000000AA /* TransactionRowView.swift in Sources */,
+				A1B2C3D420000000000000AA /* SharedComponents.swift in Sources */,
+				A1B2C3D421000000000000AA /* StatementParser.swift in Sources */,
+				A1B2C3D422000000000000AA /* GenericBankStatementParser.swift in Sources */,
+				A1B2C3D423000000000000AA /* OCRStatementParser.swift in Sources */,
+				A1B2C3D424000000000000AA /* ExportService.swift in Sources */,
+				A1B2C3D425000000000000AA /* CSVExportService.swift in Sources */,
+				A1B2C3D426000000000000AA /* XLSXExportService.swift in Sources */,
+				A1B2C3D427000000000000AA /* GoogleSheetsExportService.swift in Sources */,
+				A1B2C3D428000000000000AA /* PersistenceService.swift in Sources */,
+				A1B2C3D429000000000000AA /* Extensions.swift in Sources */,
+				A1B2C3D430000000000000AA /* SampleData.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		00000000000000000000010 /* Frameworks */ = {
+		A1B2C3D4FF00000000000033 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -173,40 +386,71 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXResourcesBuildPhase section */
-		00000000000000000000011 /* Resources */ = {
+		A1B2C3D4FF00000000000044 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A1B2C3D431000000000000AA /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin XCBuildConfiguration section */
-		00000000000000000000014 /* Debug */ = {
+		A1B2C3D4FF00000000000066 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
 				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
 				CLANG_ENABLE_MODULES = YES;
 				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
 				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
 				GCC_OPTIMIZATION_LEVEL = 0;
 				GCC_PREPROCESSOR_DEFINITIONS = (
 					"DEBUG=1",
 					"$(inherited)",
 				);
 				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
 				GCC_WARN_UNDECLARED_SELECTOR = YES;
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -216,24 +460,54 @@
 			};
 			name = Debug;
 		};
-		00000000000000000000015 /* Release */ = {
+		A1B2C3D4FF00000000000077 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
 				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
 				CLANG_ENABLE_MODULES = YES;
 				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
 				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
 				GCC_WARN_UNDECLARED_SELECTOR = YES;
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
 				SWIFT_COMPILATION_MODE = wholemodule;
@@ -241,7 +515,7 @@
 			};
 			name = Release;
 		};
-		00000000000000000000016 /* Debug */ = {
+		A1B2C3D4FF00000000000088 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -273,7 +547,7 @@
 			};
 			name = Debug;
 		};
-		00000000000000000000017 /* Release */ = {
+		A1B2C3D4FF00000000000098 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -308,20 +582,20 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		00000000000000000000013 /* Build configuration list for PBXProject "StatementSheet" */ = {
+		A1B2C3D4FF00000000000055 /* Build configuration list for PBXProject "StatementSheet" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				00000000000000000000014 /* Debug */,
-				00000000000000000000015 /* Release */,
+				A1B2C3D4FF00000000000066 /* Debug */,
+				A1B2C3D4FF00000000000077 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		0000000000000000000000E /* Build configuration list for PBXNativeTarget "StatementSheet" */ = {
+		A1B2C3D4FF00000000000022 /* Build configuration list for PBXNativeTarget "StatementSheet" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				00000000000000000000016 /* Debug */,
-				00000000000000000000017 /* Release */,
+				A1B2C3D4FF00000000000088 /* Debug */,
+				A1B2C3D4FF00000000000098 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
@@ -329,5 +603,5 @@
 /* End XCConfigurationList section */
 
 	};
-	rootObject = 00000000000000000000012 /* Project object */;
+	rootObject = A1B2C3D4FF00000000000099 /* Project object */;
 }
